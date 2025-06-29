@@ -1,0 +1,133 @@
+{
+	"meta": {
+		"generatedAt": "2025-06-29T03:50:48.880Z",
+		"tasksAnalyzed": 15,
+		"totalTasks": 15,
+		"analysisCount": 15,
+		"thresholdScore": 5,
+		"projectName": "Taskmaster",
+		"usedResearch": false
+	},
+	"complexityAnalysis": [
+		{
+			"taskId": 1,
+			"taskTitle": "Setup Project Infrastructure",
+			"complexityScore": 7,
+			"recommendedSubtasks": 5,
+			"expansionPrompt": "Break down the project infrastructure setup into detailed subtasks covering repository setup, development environment configuration, containerization, CI/CD pipeline, and documentation structure.",
+			"reasoning": "This task involves multiple technologies (Python, FastAPI, React, PostgreSQL, Docker) and requires setting up various environments and tools. The complexity comes from ensuring all components work together seamlessly across different platforms."
+		},
+		{
+			"taskId": 2,
+			"taskTitle": "LinkedIn API Integration",
+			"complexityScore": 8,
+			"recommendedSubtasks": 6,
+			"expansionPrompt": "Create detailed subtasks for LinkedIn API integration covering authentication, API client implementation, rate limiting, error handling, and testing with sandbox accounts.",
+			"reasoning": "Working with external APIs, especially LinkedIn's, involves complex authentication flows, rate limiting considerations, and careful error handling. The OAuth implementation and maintaining token refresh adds significant complexity."
+		},
+		{
+			"taskId": 3,
+			"taskTitle": "Web Scraping Module for LinkedIn Data",
+			"complexityScore": 9,
+			"recommendedSubtasks": 7,
+			"expansionPrompt": "Divide the LinkedIn web scraping module into subtasks covering terms of service compliance, browser automation setup, data extraction functions, proxy rotation, detection avoidance, and caching implementation.",
+			"reasoning": "Web scraping LinkedIn requires navigating complex terms of service, implementing sophisticated browser automation, and building robust systems to avoid detection. The technical complexity and legal considerations make this a high-complexity task."
+		},
+		{
+			"taskId": 4,
+			"taskTitle": "Database Schema Design and Implementation",
+			"complexityScore": 7,
+			"recommendedSubtasks": 5,
+			"expansionPrompt": "Break down the database implementation into subtasks covering schema design, migration system, ORM implementation, data validation, and security features including encryption and GDPR compliance.",
+			"reasoning": "Designing a comprehensive database schema with proper relationships, indexing, and security features requires careful planning. The GDPR compliance and encryption requirements add complexity to what would otherwise be a standard database implementation."
+		},
+		{
+			"taskId": 5,
+			"taskTitle": "Prospect Identification System",
+			"complexityScore": 8,
+			"recommendedSubtasks": 6,
+			"expansionPrompt": "Create subtasks for the prospect identification system covering search functionality, filtering mechanisms, growth signal algorithms, batch processing, and tagging system implementation.",
+			"reasoning": "This task requires complex algorithms to identify growth signals and relevant prospects. It combines data from multiple sources (API and scraping) and needs sophisticated filtering logic, making it highly complex."
+		},
+		{
+			"taskId": 6,
+			"taskTitle": "AI Integration for Profile Analysis",
+			"complexityScore": 8,
+			"recommendedSubtasks": 5,
+			"expansionPrompt": "Divide the AI integration task into subtasks covering API setup for GPT-4/Claude, prompt design for different analysis types, context preparation, scoring algorithm, and caching/fallback mechanisms.",
+			"reasoning": "Effectively leveraging AI models requires careful prompt engineering and context preparation. Creating a scoring algorithm based on AI outputs and implementing proper caching and fallback mechanisms adds significant complexity."
+		},
+		{
+			"taskId": 7,
+			"taskTitle": "Personalized Message Generation System",
+			"complexityScore": 9,
+			"recommendedSubtasks": 6,
+			"expansionPrompt": "Break down the message generation system into subtasks covering template design, AI personalization integration, context-aware logic, quality scoring, A/B testing framework, and human review workflow.",
+			"reasoning": "Generating effective personalized messages requires sophisticated AI integration, complex context-aware logic, and quality control mechanisms. The A/B testing framework and human review workflow add additional layers of complexity."
+		},
+		{
+			"taskId": 8,
+			"taskTitle": "Campaign Management System",
+			"complexityScore": 7,
+			"recommendedSubtasks": 5,
+			"expansionPrompt": "Create subtasks for the campaign management system covering campaign creation workflow, scheduling with rate limiting, message delivery, tracking implementation, and A/B testing functionality.",
+			"reasoning": "This system needs to coordinate multiple components while respecting LinkedIn's rate limits. The tracking and A/B testing functionality add complexity to what is otherwise a standard workflow management system."
+		},
+		{
+			"taskId": 9,
+			"taskTitle": "Response Handling and Classification System",
+			"complexityScore": 8,
+			"recommendedSubtasks": 5,
+			"expansionPrompt": "Divide the response handling system into subtasks covering response monitoring, AI classification, follow-up generation, priority scoring, and notification system implementation.",
+			"reasoning": "Accurately classifying responses and generating appropriate follow-ups requires sophisticated AI integration. The priority scoring and workflow management add complexity to ensure high-value leads are properly handled."
+		},
+		{
+			"taskId": 10,
+			"taskTitle": "Analytics and Reporting Dashboard",
+			"complexityScore": 6,
+			"recommendedSubtasks": 4,
+			"expansionPrompt": "Break down the analytics dashboard implementation into subtasks covering data model design, metrics collection, dashboard visualization, and report generation functionality.",
+			"reasoning": "While this involves standard dashboard development, the complexity comes from ensuring accurate metric calculations and creating meaningful visualizations across multiple data points. The real-time aspects add moderate complexity."
+		},
+		{
+			"taskId": 11,
+			"taskTitle": "User Authentication and Authorization System",
+			"complexityScore": 6,
+			"recommendedSubtasks": 4,
+			"expansionPrompt": "Create subtasks for the authentication system covering user model implementation, JWT authentication, two-factor authentication, and role-based access control.",
+			"reasoning": "This is a standard authentication system with some additional security features. The two-factor authentication and role-based access control add moderate complexity to an otherwise well-established pattern."
+		},
+		{
+			"taskId": 12,
+			"taskTitle": "Frontend Dashboard Implementation",
+			"complexityScore": 7,
+			"recommendedSubtasks": 5,
+			"expansionPrompt": "Divide the frontend implementation into subtasks covering UI/UX design, React component development, state management, real-time updates, and accessibility implementation.",
+			"reasoning": "Building a comprehensive dashboard with multiple views and real-time updates requires significant frontend work. The state management complexity and accessibility requirements add to the overall complexity."
+		},
+		{
+			"taskId": 13,
+			"taskTitle": "GDPR and Privacy Compliance Implementation",
+			"complexityScore": 7,
+			"recommendedSubtasks": 4,
+			"expansionPrompt": "Break down the GDPR compliance implementation into subtasks covering data retention policies, export/deletion functionality, consent management, and privacy documentation.",
+			"reasoning": "Ensuring proper GDPR compliance requires careful implementation of data handling procedures. The legal requirements and need for comprehensive audit logging add complexity to this task."
+		},
+		{
+			"taskId": 14,
+			"taskTitle": "System Deployment and DevOps Setup",
+			"complexityScore": 8,
+			"recommendedSubtasks": 5,
+			"expansionPrompt": "Create subtasks for the deployment and DevOps setup covering cloud infrastructure, Kubernetes configuration, CI/CD pipelines, monitoring/alerting, and disaster recovery implementation.",
+			"reasoning": "Setting up a complete cloud infrastructure with Kubernetes orchestration and comprehensive monitoring is complex. The need for automated deployment and disaster recovery adds significant complexity."
+		},
+		{
+			"taskId": 15,
+			"taskTitle": "System Documentation and User Guides",
+			"complexityScore": 5,
+			"recommendedSubtasks": 3,
+			"expansionPrompt": "Divide the documentation task into subtasks covering technical documentation, user guides, and training materials including video tutorials.",
+			"reasoning": "While comprehensive, this is primarily a content creation task with moderate complexity. The main challenge is ensuring accuracy and clarity across different types of documentation for various audiences."
+		}
+	]
+}

@@ -1,0 +1,184 @@
+Al Morris  0:00  
+Record, let's get it 321,
+
+Al Morris  0:09  
+yeah, we're good, okay, we're live. Okay, talk me through what's on the screen
+
+Unknown Speaker  0:18  
+I have to read now. Fuck my life. I see. We have a Tools section, if team training in the Tools section, I'm not sure why,
+
+Speaker 1  0:35  
+context engineering with scoping, acceptance and then TDD, which seems mostly correct. Proved design kind of is the same as context engineering, I think, but I don't know, there's like a whole school of thought there, I guess. And then we have a bunch of big list of agents, which I think is reasonable, because we could say, well, well, yeah, I think we'll probably get into it, but it's like, to some degree, it's the one that is the right one for the job, and to some other portion of degree, it's use one that you're good at.
+
+Al Morris  1:31  
+Okay? So what we're saying is choose the right tool for the job and do your prompt design.
+
+Unknown Speaker  1:41  
+What the fuck gun? I
+
+Al Morris  1:42  
+was that? Where'd that happen? Okay, do your prompt design? Get the right prompts. Once you have the right prompts, then you need to use the right tool. So if you're looking for like large context Gemini, we can get, we can get chatgpt to generate a bunch of different reasons that you use each of these,
+
+Speaker 1  2:08  
+but quad code flying co pilot, I know, yeah, I already know I would use, tried them all. That was the point, right? It was the whole point of the thing you
+
+Al Morris  2:23  
+want to describe, the reasons that come to mind
+
+Speaker 1  2:26  
+immediately windsurf when I need better code based understanding than cursor, because cursor is retarded. Cloud code and any of the terminal agents really are better at getting stuff done than IDEs are sure, so they can work through your linear cycle. For you, those are your work courses, okay, Klein and roo for when you need maximum control over your context window. Climb for when you only care about your context window and roo when you care about both your context window and your agent behavior, and being able to, like, save macros and shit. Okay, copilot, if you are married to VS code and busy kissing salts his ass or something. Actually co pilot. If you have this co pilot subscription and you are also hitting their API secretly, okay, if you're broke, basically
+
+Al Morris  3:36  
+got it so people who are price sensitive are gonna use one thing. People are gonna think of it a different way. Are gonna use different way, or use a different thing. We have rough ideas of what those are. As long as that's roughly well spelled out, then it's kind of okay. Actually,
+
+Speaker 1  3:53  
+it's mostly like there's like categories, really. It's like terminal agents, IDEs, other shit. Basically, cool.
+
+Al Morris  4:05  
+Okay, so on to the next one. The Workflow structure is if they have a fresh project, if they have an existing project that they want to modify, or if they have, like, a review or debug use case where they just want to, like, get really good feedback on the thing that they already have working, and they just want to not fuck it up, right?
+
+Speaker 1  4:31  
+Yeah, maybe a maybe I'm not. Ma, well, what I'm thinking is, like, okay, like, I have code and the code works, but like, I don't have any docs, I don't have tests, I don't have, like, it's just somebody shout me out some code and it works kind of situation so and which you can put yourself in if you use something like lovable or replit, which probably works for hackers. So it's like, okay, how do I make my code base not shit
+
+Al Morris  4:59  
+with it? So it's the remediation use case, right? That's probably, like, one of the big ones that people Yeah,
+
+Speaker 1  5:07  
+another, like, maybe kind of fringe use case, is translation. Like, if you have a Python repo, you can get it translated in TypeScript. TypeScript, it's pretty easy. Okay,
+
+Al Morris  5:15  
+wait, so these are actually going to be a separate section over here, but let's make specific use case list. Is it like the primary value props to your
+
+Speaker 1  5:29  
+business? Yeah, they're like general superpowers situation, right?
+
+Al Morris  5:34  
+So you said one which is code cleanup. I already have vibe code. I want to make it better, right?
+
+Al Morris  5:47  
+Okay, and then there's build me a feature, right?
+
+Unknown Speaker  5:54  
+Yeah, there's et
+
+Al Morris  5:57  
+al like, convert this the latest upgrade, the version improve security audit
+
+Speaker 1  6:06  
+chain. Yeah, that's gonna be a different thing than et al, but yeah, sure.
+
+Al Morris  6:13  
+Audit maintain is one, and then the other side of it would be like, translate from one language to another.
+
+Speaker 1  6:19  
+I might put that in like, a category of like, here are things. Here's like, a short list of things that would be impossible or, like, extremely tedious to do with your meat fingers that are, like, basically trivial if you know how to wrangle your AI properly, I see so it's like, translate the super powers, short list of like translate generates documentation based on test suite. We would generate a test suite based on, I think
+
+Al Morris  6:53  
+adding unit tests to your
+
+Speaker 1  6:57  
+existing repo, yeah, I would say like adding testing, documentation and or whatever else is missing, probably, oh, another thing is deploying to your preferred cloud or your own VPS, because chat GPT is incredibly Good at TerraForm, right So, or like IAC and deployment, I guess. Okay,
+
+Al Morris  7:25  
+so, like DevOps, basically, right? Accelerate DevOps. Yeah, I've been doing that for servers recently, and it's incredibly satisfying. It's just like, things just happen,
+
+Speaker 1  7:39  
+yeah? Well, yeah, I don't know if you've tried to. I don't use the AWS console anymore effectively. I just have chat GPT write me cloud formation. I hadn't used
+
+Al Morris  7:51  
+it in a really long time. Actually, it's kind of like, it's been a while for me since I actually, like, got in there. And now what I do is I just set up a server, and the server just runs with Cloud code on it. As soon as I set up a new instance, it just immediately has cloud code, and then it's just boom, right away.
+
+Speaker 1  8:09  
+Well, yeah, like between the way I do it is I use gorilla CLI slash characters a little bit. Basically, I have an LLM that's piloting the AWS CLI, and then I have chatgpt generate CloudFormation on the side. And so it's not just like one server, it's like everything a certified AWS professional can do on AWS. I can get models to do. They're very good at it, I see. So that's like auto scaling, fucking instance configuration and region management and monitoring, monitoring, logging, fucking model deployment, fucking cost management, actually, because they can do your your cloud trail
+
+Al Morris  9:09  
+logs too. They can be a perfect CTO. Actually, that's a really cool one. I like that. I spend way too much money on this shit. I just never know where it's going, you know.
+
+Speaker 1  9:18  
+Well, yeah, yeah. I mean, like, yeah, they're very good at running your cloud platform for you entirely, basically, as long as you kind of know how to drive them a little bit. But AWS especially, is really, or that's one I know just because, like, you can, you can anything you want to do on the entire AWS platform you can usually do with a cloud formation template, so as long as you can get that generated properly and then supplement with the CLI, like, you don't need to hire anyone that's good at Cloud. Like you can just tell a model do it. So you're saving yourself a whole engineer basically, well, yeah, well, moreover, you're saving your. Yourself fucking bankrupting yourself on vercel, because that's what, that's what we know you're going to do, because it's way easier than using the giant pain in the ass that is AWS. But if you can get, not only, you can get better quality, because you have very fine grained control, and, like, a lot more resources if you're in actual AWS, and then also, you'll sort of get used to seeing actual AWS, instead of letting evil triangle company, like, do the thing for babies and just have you, like, put in your environment variables and call it a day, and then charge you a zillion dollars.
+
+Al Morris  10:33  
+Yeah, that's true. I set up an engine X reverse proxy with HTTPS the other day. Yeah. Took me, like, maybe 10 minutes, yep, which was epic, because I used to take like, so much effort, you know, yeah. I
+
+Speaker 1  10:45  
+mean, like, if you Yeah, just ask, like, go to chatgpt, oh, three and me, Hey, can you give me a CloudFormation template? It's gonna give me a reverse proxy for my website. Just, boom, it's done one prompt absolutely every time.
+
+Al Morris  11:01  
+Okay, so we gotta clean up existing code, transform from one language to another, accelerate DevOps,
+
+Speaker 1  11:09  
+yeah, document, undocumented code bases, or, like, update shitty documentation. I know we've all ran into that. It's fucking horrible, yeah, so
+
+Al Morris  11:17  
+the audit and maintain kind of has like a second one, which is document and unit tests.
+
+Speaker 1  11:21  
+Yeah, yeah, fix a shitty test suite or update shitty documentation. Would be the my my pain points that I like solving there that makes
+
+Al Morris  11:33  
+sense. Those are important ones,
+
+Speaker 1  11:38  
+onboarding, too. I should say, just because, like, I can onboard, I can onboard into any code base in under a day,
+
+Al Morris  11:46  
+basically, right? So that comes into maintain or I have,
+
+Speaker 1  11:51  
+I would say this, at least for me. I would say that onboarding, just for me, onboarding specifically is a thing that I have tried to automate, like, I should be able to take a code base and then by the end of the day, know exactly how that code base works. And I there's so like, I use a combination of, like, deep wiki and source graph, and then like amp code to, like, run through some docs, and then I have, like, a auto PR thing that does living, read me sort of thing like, so there's like a workflow where it's like, okay, I don't care how big your code base is, I don't care how complex it is. I can onboard to it to a day, guaranteed you can do it a day in the day. So
+
+Al Morris  12:37  
+onboarding new team members to projects probably also reptile and code rabbit do this where they have, like, a they have an ease of use thing, where it's just much easier for the CTO or somebody to read through new things that are coming out. Is that, is that a big factor here? Do you think selling point is hard? I just don't know how to sell that one. Um,
+
+Speaker 1  13:01  
+well, I think you could kind of fuzzily sell it where it's like, hey, there are a lot of things that you're doing right now that are kind of a pain in the ass. Almost none of them you need to do anymore, and for the ones you still need to do, they look completely different. Is kind of the same thing. Yeah. So it's like, you still
+
+Al Morris  13:22  
+makes it more efficient, and it changes the workflow significantly enough that it's like, unrecognizable,
+
+Speaker 1  13:27  
+almost, yeah. It's like, you know, you the the way you want to. You want to rethink your approach to any problem from the ground up, basically. So, like, if what you're doing right now is, like, okay, like, yeah, I can copy paste this into chat. GPT, well, no, like you, you need to rethink your approach entirely, considering that you have, like, an infinitely patient, sometimes on acid, PhD student, that will do whatever you want all the time, and you have 1000 of them, so you kind of have to, like, reimagine your whole way you approach problems effectively,
+
+Al Morris  14:06  
+the unit testing and stuff, I feel like, is a good sign, but complicated, it's just like a hard sell, right? Because they're not going to
+
+Speaker 1  14:13  
+bleed it right away. I think kind of the way maybe you phrase it is like, okay, every code base needs fantastic testing suite, very thorough documentation, like code that is high quality and maintainable, and a team of people who know how the architecture works, whatever is missing from a given code base, we will show you how to add it with, with the use of so we
+
+Al Morris  14:45  
+set the we set the bar for like, what perfect looks like, and then we walk them back from perfect and like, here's the steps to get perfect, right,
+
+Speaker 1  14:53  
+yeah, or like. And the, you know, the kind of, maybe way you could set this up is like, Okay, here's perfect, and then here is. A very useful, wonderful library that I really want to use, but the documentation is dog shit, and I have no idea how I can possibly, like, hit any of these APIs or whatever. So like, here's how we redo all the documentation. Or, like, Okay, well, I have a well documented vibe coded front end, but there's no tests anywhere. And so like, this shit could break instantly, and I would have no idea what I'm doing. Okay, well, here's how we fix that. Go through this, yeah, you go through, like, the problem set, basically, of like, okay, like, ideally, this is you have all of these and you have nothing to worry about. But in the event, you have something to worry about, here's how you
+
+Al Morris  15:42  
+fix it. Okay? This is feeling like the beginning of something functional. Do you think we're at a point where we can deep research it and start drafting we missed any like, key topics?
+
+Speaker 1  15:53  
+Um, the thing that I would want is kind of like a, like, an actionable like, what are the what are the things? What are the things to, like, create and do next? Like, what's the task list? If I'm Claude code, what am I doing? My
+
+Al Morris  16:09  
+Oh, I see like, how the person creates their own to do list. Or,
+
+Speaker 1  16:13  
+no, no, no, it's like, okay, what based on our thing that we just did, what are the next steps that we would be taking, such that I can do supplemental deep researches or agent runs, or whatever to gotcha to prime that pump.
+
+Al Morris  16:31  
+I think we first need to have a really clear picture of what the website's gonna look like and what the value proposition is to a customer for the consulting side, which is like purely consulting and nothing else.
+
+Speaker 1  16:45  
+Yeah, maybe it won't. So let me maybe it's like, maybe it's artifacts. It's like content. The what sounds like to me is landing page, cold email with like, subject line, all that shit. Or, like, yes, like landing page, cold email campaign, Discord server and content marketing plane,
+
+Al Morris  17:11  
+that seems correct. Let's put those into i
+
+Speaker 1  17:24  
+You should join my Discord. I think I might be able to just re rig mine. Says something. It's kind of on brand anyway. Do you have one that already has people in it? Yeah, actually, it's, I really should be making more use of it. It's very it's just, it's just no cabal is a separate signal chat, but I have a lot of sub cabals in the basically, the discord is, like, whenever I have a crazy, crackpot idea, or, like, I'm running an event or whatever, I just direct people to come to the discord. And so I have, uh, I've like, a few VCs of yo, hey, that's in there. And the agent ops guys that are in there, I have everybody that showed up to the first open AI dev day to hack for the emergency hackathon. Quote, unquote, okay. And then I have everybody who came to basement AGI.
+
+Al Morris  18:19  
+What's that? What's open AI dev day? Yeah.
+
+Speaker 1  18:24  
+Yeah, open AI does like a little party where they release a bunch of stuff. And dev day, the first dev day, I think, was when they announced, I want to say custom gpts. Maybe, okay, or maybe it was, that was the second one. But basically.
+
+Transcribed by https://otter.ai
