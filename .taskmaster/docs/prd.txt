@@ -68,7 +68,7 @@ TECHNICAL REQUIREMENTS
 - Use PostgreSQL with Prisma ORM for type-safe database access
 - Store prospect information securely
 - Track interaction history
-- Maintain CRM integration capabilities
+- Maintain Hubspot CRM integration capabilities
 - Export data for analysis
 
 4. Analytics & Reporting
