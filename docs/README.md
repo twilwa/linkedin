@@ -13,6 +13,9 @@ This directory contains comprehensive documentation for the LinkedIn Outreach Ag
 
 ## Quick Links
 
+### For Everyone
+- [Slack Claude Setup Guide](slack-claude-setup.md) - How to use Claude in Slack (no coding required!)
+
 ### For Developers
 - [Getting Started](development.md#getting-started)
 - [API Documentation](api.md)
